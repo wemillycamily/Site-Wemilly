@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Carbonara Completa — Massas do Mundo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo"><span>Massas</span> do Mundo</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="massas-italianas.html" class="active">Italianas</a></li>
+          <li><a href="massas-orientais.html">Orientais</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <h1>🍝 Spaghetti alla Carbonara</h1>
+    <p>Guia completo da receita mais amada (e mais discutida) da Itália.</p>
+  </div>
+
+  <div class="breadcrumb">
+    <a href="index.html">Início</a>
+    <span>›</span>
+    <a href="massas-italianas.html">Massas Italianas</a>
+    <span>›</span>
+    <span>Carbonara — Guia Completo</span>
+  </div>
+
+  <div style="max-width:1100px; margin: 0 auto; padding: 0 2rem;">
+    <div class="anchor-nav">
+      <span>Nesta página →</span>
+      <a href="#historia">História</a>
+      <a href="#ingredientes">Ingredientes</a>
+      <a href="#preparo">Preparo</a>
+      <a href="#variacoes">Variações</a>
+      <a href="#erros">Erros Comuns</a>
+    </div>
+  </div>
+
+  <section id="historia">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <h2>A História da Carbonara</h2>
+          <div class="divider"></div>
+           <img src="data:image/jpeg;base64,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"
+       alt="Carbonara"
+       style="width:100%; max-height:340px; object-fit:cover; border-radius:12px; margin-bottom:1.5rem;" />
+
+          <p>A origem da carbonara é cercada de mistério e debate. A teoria mais aceita é que o prato surgiu em Roma no pós-Segunda Guerra Mundial, quando soldados americanos trouxeram bacon e ovos em pó para a Itália.</p>
+          <p>O nome "carbonara" provavelmente vem de <em>carbone</em> (carvão), possivelmente em homenagem aos mineiros de carvão da região de Lácio, ou pela pimenta preta que lembra farelos de carvão sobre o prato.</p>
+          <p>A receita original usa <strong>guanciale</strong> (bochecha de porco curada), <strong>pecorino romano</strong>, <strong>ovos</strong> e <strong>pimenta preta</strong>. Nada mais. O creme de leite é uma heresia culinária segundo os romanos.</p>
+        </div>
+        <div class="about-visual">
+          <div class="big-emoji">🇮🇹</div>
+          <p>"La vera carbonara non ha panna." (A verdadeira carbonara não tem creme de leite.)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ingredientes" style="background:var(--sunset-warm); padding: 2rem 0;">
+    <div class="container">
+      <h2 class="section-title">Guia de Ingredientes</h2>
+      <div class="divider"></div>
+
+      <table class="nutrition-table">
+        <thead>
+          <tr>
+            <th>Ingrediente</th>
+            <th>Quantidade (2 pessoas)</th>
+            <th>Substituto Aceito</th>
+            <th>Não Substituir Por</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Guanciale</strong></td>
+            <td>100g</td>
+            <td>Pancetta defumada</td>
+            <td>Bacon brasileiro (muito defumado)</td>
+          </tr>
+          <tr>
+            <td><strong>Gemas + Ovo</strong></td>
+            <td>2 gemas + 1 ovo</td>
+            <td>3 gemas (mais rico)</td>
+            <td>Creme de leite, nata</td>
+          </tr>
+          <tr>
+            <td><strong>Pecorino Romano</strong></td>
+            <td>60g ralado fino</td>
+            <td>50% pecorino + 50% parmesão</td>
+            <td>Queijo prato, muçarela</td>
+          </tr>
+          <tr>
+            <td><strong>Spaghetti</strong></td>
+            <td>200g</td>
+            <td>Rigatoni, tonnarelli</td>
+            <td>Massa integral (altera o sabor)</td>
+          </tr>
+          <tr>
+            <td><strong>Pimenta Preta</strong></td>
+            <td>A gosto (generoso)</td>
+            <td>—</td>
+            <td>Pimenta branca, páprica</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+  <section id="preparo">
+    <div class="container">
+      <div class="recipe-header">
+        <div class="recipe-header-emoji">👨‍🍳</div>
+        <div>
+          <h1>Preparo Passo a Passo</h1>
+          <p>Cada detalhe importa. Siga com atenção para um resultado perfeito.</p>
+          <div class="recipe-meta">
+            <div class="meta-item"><span>⏱</span><span>20 min</span></div>
+            <div class="meta-item"><span>🌡</span><span>Temperatura crítica</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="steps-box" style="margin-top:2rem;">
+        <h2>👨‍🍳 Técnica Detalhada</h2>
+        <ol>
+          <li><strong>Guanciale:</strong> Corte em cubos ou tiras de 0,5cm. Frite em frigideira fria (sem óleo) em fogo médio-baixo por 8-10 minutos até dourar e ficar crocante. A própria gordura irá derreter. Retire os pedaços e reserve a gordura na frigideira.</li>
+          <li><strong>Água do macarrão:</strong> Use bastante sal (a água deve ficar "salgada como o mar"). Cozinhe o spaghetti 1-2 minutos a menos que o indicado na embalagem — ele vai terminar de cozinhar no passo final.</li>
+          <li><strong>Emulsão de queijo e ovos:</strong> Em uma tigela grande (que não vá ao fogo), misture as gemas, o ovo, o pecorino ralado muito fino e pimenta preta generosa. Adicione 2-3 colheres de sopa da água do cozimento fervente e mexa energicamente até obter um creme amarelo brilhante.</li>
+          <li><strong>A mágica acontece fora do fogo:</strong> Escorra o spaghetti (guarde mais 1 xícara da água). Transfira para a frigideira com a gordura do guanciale — OFF DO FOGO. Mexa por 30 segundos para esfriar levemente.</li>
+          <li><strong>Incorpore o creme:</strong> Despeje a mistura de ovos sobre a massa. Mexa rapidamente em movimentos circulares. Adicione água do cozimento aos poucos (1 colher por vez) até obter um creme sedoso que envolve cada fio.</li>
+          <li><strong>Sirva imediatamente</strong> em pratos aquecidos. Adicione o guanciale crocante, mais pecorino e pimenta preta moída na hora.</li>
+        </ol>
+      </div>
+
+      <div class="tips-box">
+        <h3>⚠️ A Regra de Ouro: Temperatura</h3>
+        <ul>
+          <li>Se a mistura de ovos cozinhar demais, vira omelete com macarrão. O objetivo é pasteurizar sem coagular.</li>
+          <li>A temperatura ideal da massa ao receber os ovos é entre 65°C e 70°C — quente, mas não fervendo.</li>
+          <li>Tigela gelada ajuda: misture o creme em uma tigela fria antes de adicionar à massa.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="variacoes" style="background:var(--sunset-warm); padding: 2rem 0;">
+    <div class="container">
+      <h2 class="section-title">Variações Regionais</h2>
+      <div class="divider"></div>
+
+      <div class="cards-grid">
+        <div class="card">
+          <div class="card-img-placeholder" style="background:linear-gradient(135deg,#009246,#CE2B37)">🇮🇹</div>
+          <div class="card-body">
+            <span class="card-tag">Original</span>
+            <h3>Romana Clássica</h3>
+            <p>Guanciale, pecorino romano, gemas, ovo e pimenta. A receita original sem desvios.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img-placeholder" style="background:linear-gradient(135deg,#E8621A,#F0A500)">🥓</div>
+          <div class="card-body">
+            <span class="card-tag">Adaptação</span>
+            <h3>Com Pancetta</h3>
+            <p>Substitui o guanciale pela pancetta — mais fácil de encontrar fora da Itália, resultado muito próximo.</p>
+          </div>
+        </div>
+        <div class="card">
+          <div class="card-img-placeholder" style="background:linear-gradient(135deg,#2E7D32,#8BC34A)">🥬</div>
+          <div class="card-body">
+            <span class="card-tag">Vegetariana</span>
+            <h3>Carbonara Vegana</h3>
+            <p>Usa cogumelos defumados no lugar do guanciale e leite de castanha no lugar dos ovos.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="erros">
+    <div class="container">
+      <h2 class="section-title">Os 5 Erros Mais Comuns</h2>
+      <div class="divider"></div>
+
+      <table class="nutrition-table">
+        <thead>
+          <tr>
+            <th>#</th>
+            <th>Erro</th>
+            <th>Consequência</th>
+            <th>Solução</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>1</td>
+            <td><strong>Adicionar creme de leite</strong></td>
+            <td>Descaracteriza o prato, fica pesado e enjoativo</td>
+            <td>Use mais água do cozimento para cremosidade</td>
+          </tr>
+          <tr>
+            <td>2</td>
+            <td><strong>Misturar no fogo alto</strong></td>
+            <td>Os ovos cozinham, virando omelete</td>
+            <td>Retire a frigideira do fogo antes de adicionar os ovos</td>
+          </tr>
+          <tr>
+            <td>3</td>
+            <td><strong>Queijo não ralado fino</strong></td>
+            <td>Queijo não dissolve, fica com grumos</td>
+            <td>Rale o pecorino no ralador fino ou processe no liquidificador</td>
+          </tr>
+          <tr>
+            <td>4</td>
+            <td><strong>Esquecer a água do macarrão</strong></td>
+            <td>Massa seca, difícil de emulsificar</td>
+            <td>Reserve sempre 1 xícara antes de escorrer</td>
+          </tr>
+          <tr>
+            <td>5</td>
+            <td><strong>Alho e cebola</strong></td>
+            <td>Sobrepõe os sabores delicados do prato</td>
+            <td>A carbonara não leva nenhum desses — confie na receita</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div style="margin-top:2rem; text-align:center;">
+        <a href="massas-italianas.html" class="btn btn-outline">← Voltar para Massas Italianas</a>
+        &nbsp;
+        <a href="contato.html" class="btn">Enviar Minha Versão ✉️</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo"><span>Massas</span> do Mundo</div>
+        <p>Um projeto de amor pela culinária de massas ao redor do globo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Páginas</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="massas-italianas.html">Massas Italianas</a></li>
+          <li><a href="massas-orientais.html">Massas Orientais</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Nesta Página</h4>
+        <ul>
+          <li><a href="#historia">História</a></li>
+          <li><a href="#ingredientes">Ingredientes</a></li>
+          <li><a href="#preparo">Preparo</a></li>
+          <li><a href="#variacoes">Variações</a></li>
+          <li><a href="#erros">Erros Comuns</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Massas do Mundo — Exercício SIN1004 · UNICAP</p>
+    </div>
+  </footer>
+
+</body>
+</html>

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contato — Massas do Mundo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <div class="header-inner">
+      <div class="logo"><span>Massas</span> do Mundo</div>
+      <nav>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="massas-italianas.html">Italianas</a></li>
+          <li><a href="massas-orientais.html">Orientais</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html" class="active">Contato</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="page-hero">
+    <h1>💌 Entre em Contato</h1>
+    <p>Envie sua receita, dúvida ou sugestão — respondemos pelo WhatsApp!</p>
+  </div>
+
+  <div class="breadcrumb">
+    <a href="index.html">Início</a>
+    <span>›</span>
+    <span>Contato</span>
+  </div>
+
+  <div style="max-width:1100px; margin: 0 auto; padding: 0 2rem;">
+    <div class="anchor-nav">
+      <span>Ir para →</span>
+      <a href="#formulario">Formulário</a>
+      <a href="#faq">Dúvidas Frequentes</a>
+      <a href="#redes">Redes Sociais</a>
+    </div>
+  </div>
+  <section id="formulario">
+    <div class="container">
+      <div class="form-section">
+        <h2 class="form-title">Envie sua Receita ou Mensagem</h2>
+        <p class="form-desc">Preencha o formulário abaixo e você será redirecionado ao WhatsApp com a mensagem já formatada. É rápido e fácil!</p>
+
+        <div class="form-grid">
+
+          <div class="form-group">
+            <label for="nome">Seu Nome *</label>
+            <input type="text" id="nome" placeholder="Ex: Maria Silva" required />
+          </div>
+
+          <div class="form-group">
+            <label for="email">Seu E-mail</label>
+            <input type="email" id="email" placeholder="maria@email.com" />
+          </div>
+
+          <div class="form-group full">
+            <label>Tipo de Mensagem *</label>
+            <div class="radio-group">
+              <input type="radio" name="tipo" id="tipo1" value="Envio de Receita" checked />
+              <label for="tipo1">🍝 Envio de Receita</label>
+
+              <input type="radio" name="tipo" id="tipo2" value="Dúvida sobre Receita" />
+              <label for="tipo2">❓ Dúvida sobre Receita</label>
+
+              <input type="radio" name="tipo" id="tipo3" value="Sugestão de Melhoria" />
+              <label for="tipo3">💡 Sugestão</label>
+
+              <input type="radio" name="tipo" id="tipo4" value="Parceria" />
+              <label for="tipo4">🤝 Parceria</label>
+            </div>
+          </div>
+
+          <div class="form-group full">
+            <label for="assunto">Assunto *</label>
+            <input type="text" id="assunto" placeholder="Ex: Receita de Fettuccine Alfredo" required />
+          </div>
+
+          <div class="form-group full">
+            <label for="mensagem">Mensagem *</label>
+            <textarea id="mensagem" placeholder="Descreva sua receita ou escreva sua mensagem aqui..." required maxlength="500"></textarea>
+            <div class="char-counter"><span id="charCount">0</span>/500 caracteres</div>
+          </div>
+
+          <div class="form-group full">
+            <label for="origem">País/Origem da Receita</label>
+            <select id="origem">
+              <option value="">— Selecione —</option>
+              <option value="Itália">🇮🇹 Itália</option>
+              <option value="Japão">🇯🇵 Japão</option>
+              <option value="China">🇨🇳 China</option>
+              <option value="Tailândia">🇹🇭 Tailândia</option>
+              <option value="Brasil">🇧🇷 Brasil</option>
+              <option value="França">🇫🇷 França</option>
+              <option value="Outro">🌍 Outro</option>
+            </select>
+          </div>
+
+        </div>
+
+        <div class="whatsapp-preview" id="whatsappPreview">
+          <h4>📱 Preview da Mensagem no WhatsApp</h4>
+          <div class="whatsapp-bubble" id="previewText"></div>
+        </div>
+
+        <div id="successMsg" class="success-msg">
+          ✅ Redirecionando para o WhatsApp... Se nada aconteceu, verifique se o WhatsApp está instalado.
+        </div>
+
+        <button class="btn-whatsapp" onclick="enviarWhatsApp()">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+          Enviar pelo WhatsApp
+        </button>
+
+      </div>
+    </div>
+  </section>
+
+
+  <section id="faq" style="background:var(--sunset-warm); padding: 2rem 0;">
+    <div class="container">
+      <h2 class="section-title">Dúvidas Frequentes</h2>
+      <div class="divider"></div>
+
+      <table class="nutrition-table">
+        <thead>
+          <tr>
+            <th>Pergunta</th>
+            <th>Resposta</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Posso enviar receita de qualquer país?</strong></td>
+            <td>Sim! Aceitamos receitas de massas de qualquer lugar do mundo.</td>
+          </tr>
+          <tr>
+            <td><strong>Preciso ser chef profissional?</strong></td>
+            <td>Não! Recebemos receitas de cozinheiros de todos os níveis.</td>
+          </tr>
+          <tr>
+            <td><strong>Minha receita será publicada?</strong></td>
+            <td>As receitas aprovadas são testadas e publicadas com crédito ao autor.</td>
+          </tr>
+          <tr>
+            <td><strong>Quanto tempo para receber resposta?</strong></td>
+            <td>Geralmente respondemos em até 48 horas pelo WhatsApp.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- REDES SOCIAIS -->
+  <section id="redes">
+    <div class="container">
+      <h2 class="section-title">Nossas Redes</h2>
+      <div class="divider"></div>
+      <div class="links-grid">
+        <div class="link-card">
+          <div class="icon">📸</div>
+          <h4>Instagram</h4>
+          <p>Fotos dos pratos, bastidores e receitas rápidas no nosso perfil.</p>
+          <a href="https://instagram.com" target="_blank" rel="noopener">@massasdomundo →</a>
+        </div>
+        <div class="link-card">
+          <div class="icon">▶️</div>
+          <h4>YouTube</h4>
+          <p>Vídeos passo a passo das receitas mais populares do site.</p>
+          <a href="https://youtube.com" target="_blank" rel="noopener">Canal Massas do Mundo →</a>
+        </div>
+        <div class="link-card">
+          <div class="icon">💬</div>
+          <h4>WhatsApp</h4>
+          <p>Fale diretamente conosco pelo WhatsApp para dúvidas e receitas.</p>
+          <a href="#formulario">Usar formulário acima →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <div class="logo"><span>Massas</span> do Mundo</div>
+        <p>Um projeto de amor pela culinária de massas ao redor do globo.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Páginas</h4>
+        <ul>
+          <li><a href="index.html">Início</a></li>
+          <li><a href="massas-italianas.html">Massas Italianas</a></li>
+          <li><a href="massas-orientais.html">Massas Orientais</a></li>
+          <li><a href="sobre.html">Sobre</a></li>
+          <li><a href="contato.html">Contato</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Contato</h4>
+        <ul>
+          <li><a href="#formulario">Formulário WhatsApp</a></li>
+          <li><a href="#faq">Dúvidas Frequentes</a></li>
+          <li><a href="#redes">Redes Sociais</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 Massas do Mundo — Exercício SIN1004 · UNICAP</p>
+    </div>
+  </footer>
+
+
+  <script>
+    const mensagemEl = document.getElementById('mensagem');
+    const charCount  = document.getElementById('charCount');
+
+    mensagemEl.addEventListener('input', function () {
+      charCount.textContent = this.value.length;
+      atualizarPreview();
+    });
+
+    ['nome', 'email', 'assunto', 'origem'].forEach(id => {
+      document.getElementById(id).addEventListener('input', atualizarPreview);
+    });
+
+    document.querySelectorAll('input[name="tipo"]').forEach(radio => {
+      radio.addEventListener('change', atualizarPreview);
+    });
+
+    document.getElementById('origem').addEventListener('change', atualizarPreview);
+
+    function getTipo() {
+      const checked = document.querySelector('input[name="tipo"]:checked');
+      return checked ? checked.value : '';
+    }
+
+    function montarMensagem() {
+      const nome     = document.getElementById('nome').value.trim();
+      const email    = document.getElementById('email').value.trim();
+      const assunto  = document.getElementById('assunto').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+      const origem   = document.getElementById('origem').value;
+      const tipo     = getTipo();
+
+      return `🍝 *Massas do Mundo — Nova Mensagem*\n\n` +
+        `*Nome:* ${nome || '(não informado)'}\n` +
+        `*E-mail:* ${email || '(não informado)'}\n` +
+        `*Tipo:* ${tipo}\n` +
+        `*Assunto:* ${assunto || '(não informado)'}\n` +
+        (origem ? `*Origem da Receita:* ${origem}\n` : '') +
+        `\n*Mensagem:*\n${mensagem || '(vazia)'}`;
+    }
+
+    function atualizarPreview() {
+      const preview = document.getElementById('whatsappPreview');
+      const previewText = document.getElementById('previewText');
+      const nome = document.getElementById('nome').value.trim();
+
+      if (nome.length > 1) {
+        preview.classList.add('visible');
+        previewText.textContent = montarMensagem();
+      } else {
+        preview.classList.remove('visible');
+      }
+    }
+
+    function enviarWhatsApp() {
+      const nome     = document.getElementById('nome').value.trim();
+      const assunto  = document.getElementById('assunto').value.trim();
+      const mensagem = document.getElementById('mensagem').value.trim();
+
+
+      if (!nome) {
+        alert('Por favor, informe seu nome.');
+        document.getElementById('nome').focus();
+        return;
+      }
+      if (!assunto) {
+        alert('Por favor, informe o assunto.');
+        document.getElementById('assunto').focus();
+        return;
+      }
+      if (!mensagem) {
+        alert('Por favor, escreva sua mensagem.');
+        document.getElementById('mensagem').focus();
+        return;
+      }
+
+      const numero = '558185612644';
+
+      const texto = montarMensagem();
+      const urlEncoded = encodeURIComponent(texto);
+      const whatsappURL = `https://wa.me/${numero}?text=${urlEncoded}`;
+
+      document.getElementById('successMsg').classList.add('visible');
+
+      setTimeout(() => {
+        window.open(whatsappURL, '_blank');
+      }, 1000);
+    }
+  </script>
+
+</body>
+</html>
